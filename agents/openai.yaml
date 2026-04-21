@@ -1,0 +1,7 @@
+interface:
+  display_name: "SDR Agent Live Edit Skill"
+  short_description: "Use a chosen browser login state to inspect and modify live SDR prompt, flow, and rule config"
+  default_prompt: "Use $sdr-agent-live-edit-skill when the user wants to open the live SDR platform with a specified browser or local logged-in session, confirm the real target object, preview a bounded patch, apply a controlled live edit, and hand off regression to the diagnosis or local test skills."
+
+policy:
+  allow_implicit_invocation: true
